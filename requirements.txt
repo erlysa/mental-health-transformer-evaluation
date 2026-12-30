@@ -1,0 +1,17 @@
+# Dependencies detected in the supplied notebooks.
+# Unpinned: replace with versions captured from the actual experimental runtime.
+numpy
+pandas
+torch
+transformers
+huggingface-hub
+optuna
+scikit-learn
+scipy
+statsmodels
+matplotlib
+seaborn
+openpyxl
+IPython
+jupyter
+kaggle

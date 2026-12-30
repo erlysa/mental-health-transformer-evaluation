@@ -1,0 +1,38 @@
+# Credentials and local environment
+.env
+.env.*
+kaggle.json
+.huggingface/
+.cache/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+
+# Private data, raw output and large artifacts
+/dataset/
+/data/
+/private/
+/output_nb*/
+/output_optuna/
+/rev[0-9][0-9]/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.npy
+*.npz
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+anotator_*.csv
+
+# Publication archive: only README files are tracked by default.
+# Add individual inspected aggregate result files explicitly with git add -f.
+!/results/
+/results/**
+!/results/**/
+!/results/**/README.md
